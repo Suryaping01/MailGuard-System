@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+reports/
+temp_attachments/
+*.pdf
+*.docx
+.DS_Store
